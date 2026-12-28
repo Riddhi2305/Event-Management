@@ -1,0 +1,20 @@
+admin@gmail.com   
+admin123
+
+vendor@gmail.com
+vendor123
+
+ruhi@gmail.com
+password
+
+
+fontend run kar va --> npm run dev 
+backend mate ----> cd backend then enter +  npm start 
+				
+https://facematrix.sonomainfotech.in
+dev.sonoma@gmail.com
+password
+
+
+dev79899@gmail.com
+Pateldev@71103
